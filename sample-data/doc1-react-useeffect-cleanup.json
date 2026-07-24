@@ -1,0 +1,7 @@
+{
+  "url": "https://react.dev/learn/synchronizing-with-effects",
+  "title": "Synchronizing with Effects",
+  "sourceType": "official_docs",
+  "domain": "react.dev",
+  "content": "Some components need to synchronize with external systems. For example, you might want to control a non-React component based on the React state, set up a server connection, or send an analytics log when a component appears on the screen. Effects let you run some code after rendering so that you can synchronize your component with a system outside of React. A useEffect Hook accepts two arguments, a function containing the effect code, and an optional dependency array. React will re-run the effect whenever one of the dependencies changes between renders. Many effects also need to clean up after themselves. A chat connection should disconnect, a subscription should unsubscribe, a timer should be cleared. You do this by returning a cleanup function from your effect. React will call this cleanup function before the component is removed from the screen, and also before re-running the effect due to a re-render caused by changed dependencies. In development, React intentionally calls your setup and cleanup one extra time before the actual setup, in order to help you find bugs where the cleanup does not properly undo what the setup did. If you forget to write a proper cleanup function, your effects may run more times than expected, connections may leak, or you may see duplicated subscriptions building up over time."
+}

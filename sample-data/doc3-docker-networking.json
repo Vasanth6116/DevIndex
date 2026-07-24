@@ -1,0 +1,7 @@
+{
+  "url": "https://www.docker.com/blog/understanding-docker-networking-basics/",
+  "title": "Understanding Docker Networking Basics",
+  "sourceType": "engineering_blog",
+  "domain": "docker.com",
+  "content": "When you run containers, they need a way to talk to each other and to the outside world, and that is where Docker networking comes in. By default, Docker creates a bridge network on your host, and every container attached to this bridge gets its own internal IP address, allowing containers to communicate with one another using those addresses. Containers on the same custom bridge network can also resolve each other by container name, which is extremely useful in a multi-service application such as a backend API container needing to reach a database container without hardcoding IP addresses. Docker Compose automatically creates a dedicated network for all the services defined in a single compose file, so a service named redis can be reached by other services simply using the hostname redis. Port publishing, done with the ports option, maps a container's internal port to a port on the host machine, which is what makes a containerized web server actually reachable from your browser. It's a common mistake to forget that two containers can talk to each other over the internal Docker network even without publishing any ports at all, since port publishing is only required for access from outside the Docker host itself."
+}

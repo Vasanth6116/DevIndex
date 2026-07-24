@@ -1,0 +1,15 @@
+{
+  "name": "devindex",
+  "version": "1.0.0",
+  "description": "A vertical search engine for devs",
+  "license": "ISC",
+  "author": "Vasanth JP",
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}

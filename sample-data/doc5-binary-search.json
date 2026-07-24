@@ -1,0 +1,7 @@
+{
+  "url": "https://www.geeksforgeeks.org/dsa/binary-search/",
+  "title": "Binary Search Algorithm",
+  "sourceType": "educational",
+  "domain": "geeksforgeeks.org",
+  "content": "Binary search is a searching algorithm used to find the position of a target value within a sorted array. It works by repeatedly dividing the search interval in half. If the value of the target is less than the item in the middle of the interval, the search continues on the lower half, otherwise it continues on the upper half. This process repeats until the target value is found or the interval is empty. Binary search has a time complexity of O(log n), which makes it significantly faster than linear search, which has a time complexity of O(n), especially for large sorted datasets. However, binary search requires the input array to already be sorted, and if the array is unsorted, it must first be sorted, which itself takes at least O(n log n) time using an efficient comparison based sorting algorithm. Binary search can be implemented either iteratively using a loop and two pointers representing the low and high bounds, or recursively by repeatedly calling the function on a smaller sub array. The iterative approach is generally preferred in production code because it avoids the overhead and stack space of recursive function calls, which matters when searching over very large arrays."
+}

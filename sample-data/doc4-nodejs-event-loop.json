@@ -1,0 +1,7 @@
+{
+  "url": "https://nodejs.org/en/learn/asynchronous-work/event-loop-timers-and-nexttick",
+  "title": "The Node.js Event Loop",
+  "sourceType": "official_docs",
+  "domain": "nodejs.org",
+  "content": "The event loop is what allows Node.js to perform non-blocking input output operations, despite the fact that JavaScript itself is single threaded, by offloading operations to the system kernel whenever possible. When Node.js starts, it initializes the event loop, processes the provided input script, and then begins processing the event loop. Each cycle of the event loop is called a phase, and phases include timers, pending callbacks, poll, check, and close callbacks, each with its own queue of callback functions to execute. The timers phase executes callbacks scheduled by setTimeout and setInterval. The poll phase retrieves new input output events and executes their related callbacks, and it will block here if there is nothing else scheduled. Understanding the event loop matters because a long running synchronous function will block the entire event loop, meaning no other callbacks, timers, or incoming requests can be processed until that function finishes, which is a common cause of unresponsive Node.js servers under load. Developers can use process.nextTick to schedule a callback to run immediately after the current operation completes, before the event loop continues to the next phase, which is useful but can starve the event loop if used recursively without care."
+}
