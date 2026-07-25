@@ -4,12 +4,13 @@
   "description": "A vertical search engine for devs",
   "license": "ISC",
   "author": "Vasanth JP",
-  "type": "commonjs",
+  "type": "module",
   "main": "index.js",
   "directories": {
     "test": "tests"
   },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node index.js"
   }
 }
