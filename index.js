@@ -1,8 +1,7 @@
 import lowerCase from "./src/TextProcessing/lowerCase.js";
 import unicodeNormalize from "./src/TextProcessing/unicodeNormalize.js";
-import scanTokens from "./src/TextProcessing/scanTokens.js";
 import lexer from "./src/TextProcessing/lexerTokenizer.js";
-import tokenize from "./src/TextProcessing/tokenize.js";
+import removeStopWords from "./src/TextProcessing/stopWordRemover.js";
 var str = "Hello World Café";
 
 //console.log("lower case:", lowerCaseRes);
@@ -27,8 +26,12 @@ for (const sentence of testSentences) {
   console.log("unicode Normalisation", unicodeNormalize(unicodeNormalizeRes));
   console.log(
     "TOKENS:",
-    lexer(unicodeNormalizeRes).map(
-      (t) => `${t.value} (${t.type})`,
-    ),
+
+    lexer(unicodeNormalizeRes).map((t) => `${t.value} (${t.type})`),
+  );
+  const tokens = lexer(unicodeNormalizeRes);
+  console.log(
+    "TOKENS after Stop word removal:",
+    removeStopWords(tokens).map((t) => `${t.value} (${t.type})`),
   );
 }
