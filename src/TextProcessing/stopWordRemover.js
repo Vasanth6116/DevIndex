@@ -165,11 +165,11 @@ const STOP_WORDS = new Set([
   "much",
   "many",
   "still",
+  "us",
 ]);
 export default function removeStopWords(tokens) {
   let newtokens = [];
   for (const x of tokens) {
-    console.log(x);
     if (STOP_WORDS.has(x.value)) {
       continue;
     }

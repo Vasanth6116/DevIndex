@@ -2,8 +2,10 @@ import lowerCase from "./src/TextProcessing/lowerCase.js";
 import unicodeNormalize from "./src/TextProcessing/unicodeNormalize.js";
 import lexer from "./src/TextProcessing/lexerTokenizer.js";
 import removeStopWords from "./src/TextProcessing/stopWordRemover.js";
+import stemming from "./src/TextProcessing/stemming.js";
+import pkg from "natural";
+const { PorterStemmer } = pkg;
 var str = "Hello World Café";
-
 //console.log("lower case:", lowerCaseRes);
 
 //console.log("unicode normalize:", lowerCaseRes);
@@ -21,17 +23,24 @@ const testSentences = [
 for (const sentence of testSentences) {
   console.log(`\nINPUT:  ${sentence}`);
   var lowerCaseRes = lowerCase(sentence);
-  console.log("Lowercase", lowerCase(lowerCaseRes));
+  console.log("Lowercase", lowerCaseRes);
   var unicodeNormalizeRes = unicodeNormalize(lowerCaseRes);
-  console.log("unicode Normalisation", unicodeNormalize(unicodeNormalizeRes));
+  console.log("unicode Normalisation", unicodeNormalizeRes);
+  const tokens = lexer(unicodeNormalizeRes);
   console.log(
     "TOKENS:",
 
-    lexer(unicodeNormalizeRes).map((t) => `${t.value} (${t.type})`),
+    tokens.map((t) => `${t.value} (${t.type})`),
   );
-  const tokens = lexer(unicodeNormalizeRes);
+  const stoptokens = removeStopWords(tokens);
   console.log(
     "TOKENS after Stop word removal:",
-    removeStopWords(tokens).map((t) => `${t.value} (${t.type})`),
+    stoptokens.map((t) => `${t.value} (${t.type})`),
+  );
+  console.log(
+    "TOKENS after stemming:",
+    stemming(stoptokens).map((t) => `${t.value} (${t.type})`),
   );
 }
+// let res = PorterStemmer.stem("ants");
+// console.log(res);
