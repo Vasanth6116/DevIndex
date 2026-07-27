@@ -1,4 +1,5 @@
 # Indexing
+
 ## Developer Knowledge Search Engine
 
 **Status:** Draft v1.0
@@ -9,7 +10,7 @@
 
 ## 1. Why Indexing Is the Heart of This Project
 
-Everything before this stage (crawling, text processing) exists to produce clean tokens. Everything after this stage (ranking, search API) exists to *use* the index. The index itself is the core data structure that makes search fast — without it, "search" would mean scanning every document's full text on every query (an O(N × document length) linear scan), which does not scale even at project scale (10,000+ documents).
+Everything before this stage (crawling, text processing) exists to produce clean tokens. Everything after this stage (ranking, search API) exists to _use_ the index. The index itself is the core data structure that makes search fast — without it, "search" would mean scanning every document's full text on every query (an O(N × document length) linear scan), which does not scale even at project scale (10,000+ documents).
 
 This document explains the inverted index in full — the same structure used (in far more sophisticated form) by every real search engine, including Elasticsearch/Lucene internally. Understanding it from first principles is the single strongest piece of evidence that this project isn't a "wrapper" around someone else's search library.
 
@@ -68,15 +69,15 @@ A naive posting list is just a list of document IDs. A useful one carries more i
 ]
 ```
 
-| Field | Purpose |
-|---|---|
-| `docId` | Which document contains this term |
+| Field           | Purpose                                                                                                   |
+| --------------- | --------------------------------------------------------------------------------------------------------- |
+| `docId`         | Which document contains this term                                                                         |
 | `termFreq` (TF) | How many times the term appears in this document — feeds directly into TF-IDF/BM25 scoring (`RANKING.md`) |
-| `positions` | Word-offset positions within the document — enables **phrase queries** (see Section 5) |
+| `positions`     | Word-offset positions within the document — enables **phrase queries** (see Section 5)                    |
 
 ### Document Frequency (DF)
 
-Alongside each term's posting list, we store **document frequency** — the *number of documents* containing the term (i.e., `postingList.length`), which is used to compute IDF (`RANKING.md`). This is typically stored as metadata on the term entry itself, not recomputed by scanning the posting list on every query.
+Alongside each term's posting list, we store **document frequency** — the _number of documents_ containing the term (i.e., `postingList.length`), which is used to compute IDF (`RANKING.md`). This is typically stored as metadata on the term entry itself, not recomputed by scanning the posting list on every query.
 
 ```
 "hook" → {
@@ -103,6 +104,7 @@ Every document needs a stable, unique identifier used throughout the index (rath
 Storing term positions (Section 3) enables answering **phrase queries** — e.g., a user searching `"cleanup function"` as an exact phrase, not just documents containing both words anywhere.
 
 **Algorithm (intersection with position adjacency check):**
+
 1. Look up posting lists for `"cleanup"` and `"function"`.
 2. Find documents present in **both** posting lists (standard intersection, like a boolean AND).
 3. For each such document, check whether `"cleanup"`'s position list contains a value `p` such that `"function"`'s position list contains `p + 1` (i.e., they appear consecutively).
@@ -124,11 +126,11 @@ At web scale, posting lists for common terms can contain millions of entries, an
 
 **At this project's scale (thousands–tens of thousands of documents), full compression schemes are not required for correctness or acceptable performance** — but understanding them is valuable interview knowledge, so they're documented here conceptually even though not implemented.
 
-| Technique | Idea | Why It Helps at Scale |
-|---|---|---|
-| **Delta encoding** | Store gaps between sorted document IDs instead of absolute IDs (e.g., `[2, 5, 9]` → `[2, 3, 4]`) | Gaps are smaller numbers, compress better |
-| **Variable byte encoding** | Use fewer bytes for smaller numbers | Reduces posting list size on disk |
-| **Front coding** (for the term dictionary) | Store only the differing suffix between alphabetically adjacent terms | Reduces dictionary storage size |
+| Technique                                  | Idea                                                                                             | Why It Helps at Scale                     |
+| ------------------------------------------ | ------------------------------------------------------------------------------------------------ | ----------------------------------------- |
+| **Delta encoding**                         | Store gaps between sorted document IDs instead of absolute IDs (e.g., `[2, 5, 9]` → `[2, 3, 4]`) | Gaps are smaller numbers, compress better |
+| **Variable byte encoding**                 | Use fewer bytes for smaller numbers                                                              | Reduces posting list size on disk         |
+| **Front coding** (for the term dictionary) | Store only the differing suffix between alphabetically adjacent terms                            | Reduces dictionary storage size           |
 
 **Decision for this project:** Not implemented — documented as a "Future Improvements" item with clear reasoning: at 10,000–50,000 documents, uncompressed posting lists stored as MongoDB documents remain fast and simple, and implementing compression now would add complexity disproportionate to any measurable benefit at this scale. This is itself a legitimate engineering judgment call worth stating plainly in an interview, rather than compressing prematurely to "look more sophisticated."
 
@@ -157,6 +159,7 @@ Collection: inverted_index
 ### 8.1 Adding a New Document
 
 For each unique term in the new document's token stream:
+
 1. Look up the term's index entry (or create if it doesn't exist).
 2. Append a new posting `{ docId, termFreq, positions }`.
 3. Increment `documentFrequency`.
@@ -164,12 +167,14 @@ For each unique term in the new document's token stream:
 ### 8.2 Recrawled/Updated Document
 
 If a document is recrawled and its content changed (detected via content hash, see `CRAWLER.md` §2.4):
+
 1. Remove all existing postings referencing this `docId` from every term it previously contributed to (requires either scanning the old token list stored alongside the document, or a document → term-list lookup for efficient removal — store this alongside the `documents` collection entry).
 2. Re-run the addition process (Section 8.1) with the new content.
 
 ### 8.3 Deletion
 
 If a document is removed from the corpus (e.g., a crawled page returns 404 on recrawl):
+
 1. For every term the document previously contributed to, remove its posting entry and decrement `documentFrequency`.
 2. If a term's posting list becomes empty, remove the term entirely from the index.
 
@@ -185,24 +190,24 @@ Because updates/deletions are handled per-document (Sections 8.2–8.3) rather t
 
 This expands on `SYSTEM_ARCHITECTURE.md` Decision #4 with the algorithmic detail now established above.
 
-| Approach | What It Actually Gives You | What You'd Be Able to Explain in an Interview |
-|---|---|---|
-| **Elasticsearch** | Production-grade, distributed, compressed, battle-tested inverted index (built on Apache Lucene) | "I configured Elasticsearch and it handled ranking for me" — true, but shallow |
-| **Lunr.js** | Lightweight, in-process full-text search library with its own inverted index implementation | Better than Elasticsearch for learning value (you can read its source), but you still didn't build it |
-| **FlexSearch** | High-performance JS full-text search library, highly optimized | Similar trade-off to Lunr.js — great library, but using it doesn't teach you the internals |
-| **Hand-built (this project)** | Slower, less feature-complete, but every line is yours | "Here's my posting list structure, here's my phrase-query intersection algorithm, here's why I chose not to implement compression yet" — deep, defensible, demonstrable |
+| Approach                      | What It Actually Gives You                                                                       | What You'd Be Able to Explain in an Interview                                                                                                                           |
+| ----------------------------- | ------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Elasticsearch**             | Production-grade, distributed, compressed, battle-tested inverted index (built on Apache Lucene) | "I configured Elasticsearch and it handled ranking for me" — true, but shallow                                                                                          |
+| **Lunr.js**                   | Lightweight, in-process full-text search library with its own inverted index implementation      | Better than Elasticsearch for learning value (you can read its source), but you still didn't build it                                                                   |
+| **FlexSearch**                | High-performance JS full-text search library, highly optimized                                   | Similar trade-off to Lunr.js — great library, but using it doesn't teach you the internals                                                                              |
+| **Hand-built (this project)** | Slower, less feature-complete, but every line is yours                                           | "Here's my posting list structure, here's my phrase-query intersection algorithm, here's why I chose not to implement compression yet" — deep, defensible, demonstrable |
 
-**Recommended Choice for This Project:** Hand-built, for the reasons established in `SYSTEM_ARCHITECTURE.md` Decision #4 and reinforced here: the algorithmic content of this document (posting lists, phrase-query intersection, incremental updates) is *exactly* the material that separates a real IR project from a search-bar CRUD app. Elasticsearch is documented as the honest production-path alternative — you should be able to say precisely what it would replace and why it's better at real scale (built-in compression, distributed sharding, mature relevance tuning, fuzzy matching) without pretending your hand-built version matches it.
+**Recommended Choice for This Project:** Hand-built, for the reasons established in `SYSTEM_ARCHITECTURE.md` Decision #4 and reinforced here: the algorithmic content of this document (posting lists, phrase-query intersection, incremental updates) is _exactly_ the material that separates a real IR project from a search-bar CRUD app. Elasticsearch is documented as the honest production-path alternative — you should be able to say precisely what it would replace and why it's better at real scale (built-in compression, distributed sharding, mature relevance tuning, fuzzy matching) without pretending your hand-built version matches it.
 
 ---
 
 ## Recommended Tools
 
-| Tool | Purpose | Why | Should We Use? |
-|---|---|---|---|
-| MongoDB | Backing store for `inverted_index` and `documents` collections | Already justified in `TECH_STACK.md`; native `_id` indexing gives fast term lookup without extra infra | ✅ Yes |
-| Node.js `Map` (in-memory cache) | Optional cache for hot/frequent terms | Avoids repeated DB round-trips for common queries | ⚠️ Phase 2 optimization |
-| Elasticsearch | Production-grade alternative | Documented, not used — see Section 9 | ❌ Not for this project (documented alternative only) |
+| Tool                            | Purpose                                                        | Why                                                                                                    | Should We Use?                                        |
+| ------------------------------- | -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ | ----------------------------------------------------- |
+| MongoDB                         | Backing store for `inverted_index` and `documents` collections | Already justified in `TECH_STACK.md`; native `_id` indexing gives fast term lookup without extra infra | ✅ Yes                                                |
+| Node.js `Map` (in-memory cache) | Optional cache for hot/frequent terms                          | Avoids repeated DB round-trips for common queries                                                      | ⚠️ Phase 2 optimization                               |
+| Elasticsearch                   | Production-grade alternative                                   | Documented, not used — see Section 9                                                                   | ❌ Not for this project (documented alternative only) |
 
 ## Recommended Libraries
 
@@ -244,7 +249,7 @@ services/indexer/
 
 ## Learning Resources
 
-- *Introduction to Information Retrieval* (Manning, Raghavan, Schütze), Chapters 1–2 and 5 (index construction and compression) — the canonical reference for everything in this document.
+- _Introduction to Information Retrieval_ (Manning, Raghavan, Schütze), Chapters 1–2 and 5 (index construction and compression) — the canonical reference for everything in this document.
 - Apache Lucene's index file format documentation — useful for understanding what a production-grade version of this looks like, even though we're not using Lucene directly.
 - MongoDB indexing documentation — for understanding how `_id`-based lookups are physically implemented underneath your inverted index storage.
 

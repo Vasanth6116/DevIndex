@@ -1,0 +1,4183 @@
+{
+  "index": {
+    "compon": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 5,
+          "position": [
+            0,
+            9,
+            19,
+            29,
+            69
+          ]
+        }
+      ]
+    },
+    "need": {
+      "documentFrequency": 3,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 2,
+          "position": [
+            1,
+            52
+          ]
+        },
+        {
+          "docId": "doc2",
+          "termFreq": 3,
+          "position": [
+            94,
+            99,
+            103
+          ]
+        },
+        {
+          "docId": "doc3",
+          "termFreq": 2,
+          "position": [
+            3,
+            44
+          ]
+        }
+      ]
+    },
+    "synchron": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 2,
+          "position": [
+            2,
+            28
+          ]
+        },
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            78
+          ]
+        }
+      ]
+    },
+    "extern": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            3
+          ]
+        }
+      ]
+    },
+    "system": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 2,
+          "position": [
+            4,
+            30
+          ]
+        },
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            16
+          ]
+        }
+      ]
+    },
+    "exampl": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            5
+          ]
+        }
+      ]
+    },
+    "want": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            6
+          ]
+        }
+      ]
+    },
+    "control": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            7
+          ]
+        }
+      ]
+    },
+    "non-react": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            8
+          ]
+        }
+      ]
+    },
+    "base": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            10
+          ]
+        },
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            75
+          ]
+        }
+      ]
+    },
+    "react": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 5,
+          "position": [
+            11,
+            32,
+            44,
+            65,
+            80
+          ]
+        }
+      ]
+    },
+    "state": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            12
+          ]
+        }
+      ]
+    },
+    "set": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            13
+          ]
+        }
+      ]
+    },
+    "server": {
+      "documentFrequency": 3,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            14
+          ]
+        },
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            87
+          ]
+        },
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            96
+          ]
+        }
+      ]
+    },
+    "connect": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 3,
+          "position": [
+            15,
+            55,
+            106
+          ]
+        }
+      ]
+    },
+    "send": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            16
+          ]
+        }
+      ]
+    },
+    "analyt": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            17
+          ]
+        }
+      ]
+    },
+    "log": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            18
+          ]
+        }
+      ]
+    },
+    "c++": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            20
+          ]
+        }
+      ]
+    },
+    "appear": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            21
+          ]
+        }
+      ]
+    },
+    "screen": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 2,
+          "position": [
+            22,
+            71
+          ]
+        }
+      ]
+    },
+    "effect": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 7,
+          "position": [
+            23,
+            39,
+            46,
+            51,
+            64,
+            73,
+            102
+          ]
+        }
+      ]
+    },
+    "let": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            24
+          ]
+        }
+      ]
+    },
+    "run": {
+      "documentFrequency": 3,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 2,
+          "position": [
+            25,
+            103
+          ]
+        },
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            0
+          ]
+        },
+        {
+          "docId": "doc4",
+          "termFreq": 2,
+          "position": [
+            77,
+            103
+          ]
+        }
+      ]
+    },
+    "code": {
+      "documentFrequency": 3,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 2,
+          "position": [
+            26,
+            40
+          ]
+        },
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            117
+          ]
+        },
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            102
+          ]
+        }
+      ]
+    },
+    "render": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 2,
+          "position": [
+            27,
+            50
+          ]
+        }
+      ]
+    },
+    "outsid": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            31
+          ]
+        },
+        {
+          "docId": "doc3",
+          "termFreq": 2,
+          "position": [
+            5,
+            108
+          ]
+        }
+      ]
+    },
+    "useeffect": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            33
+          ]
+        }
+      ]
+    },
+    "hook": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            34
+          ]
+        }
+      ]
+    },
+    "accept": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            35
+          ]
+        }
+      ]
+    },
+    "argument": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            36
+          ]
+        }
+      ]
+    },
+    "function": {
+      "documentFrequency": 4,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 4,
+          "position": [
+            37,
+            63,
+            68,
+            101
+          ]
+        },
+        {
+          "docId": "doc2",
+          "termFreq": 4,
+          "position": [
+            29,
+            54,
+            59,
+            85
+          ]
+        },
+        {
+          "docId": "doc4",
+          "termFreq": 3,
+          "position": [
+            49,
+            79,
+            90
+          ]
+        },
+        {
+          "docId": "doc5",
+          "termFreq": 2,
+          "position": [
+            93,
+            108
+          ]
+        }
+      ]
+    },
+    "contain": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            38
+          ]
+        },
+        {
+          "docId": "doc3",
+          "termFreq": 8,
+          "position": [
+            2,
+            17,
+            25,
+            30,
+            35,
+            43,
+            47,
+            95
+          ]
+        }
+      ]
+    },
+    "option": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            41
+          ]
+        },
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            76
+          ]
+        }
+      ]
+    },
+    "depend": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 3,
+          "position": [
+            42,
+            48,
+            78
+          ]
+        }
+      ]
+    },
+    "arrai": {
+      "documentFrequency": 3,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            43
+          ]
+        },
+        {
+          "docId": "doc2",
+          "termFreq": 12,
+          "position": [
+            0,
+            12,
+            24,
+            33,
+            37,
+            45,
+            49,
+            61,
+            71,
+            81,
+            86,
+            96
+          ]
+        },
+        {
+          "docId": "doc5",
+          "termFreq": 5,
+          "position": [
+            11,
+            61,
+            64,
+            96,
+            113
+          ]
+        }
+      ]
+    },
+    "re-run": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 2,
+          "position": [
+            45,
+            72
+          ]
+        }
+      ]
+    },
+    "whenev": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            47
+          ]
+        },
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            18
+          ]
+        }
+      ]
+    },
+    "chang": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 2,
+          "position": [
+            49,
+            77
+          ]
+        }
+      ]
+    },
+    "clean": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            53
+          ]
+        }
+      ]
+    },
+    "chat": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            54
+          ]
+        }
+      ]
+    },
+    "disconnect": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            56
+          ]
+        }
+      ]
+    },
+    "subscript": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 2,
+          "position": [
+            57,
+            110
+          ]
+        }
+      ]
+    },
+    "unsubscrib": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            58
+          ]
+        }
+      ]
+    },
+    "timer": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            59
+          ]
+        },
+        {
+          "docId": "doc4",
+          "termFreq": 3,
+          "position": [
+            40,
+            51,
+            86
+          ]
+        }
+      ]
+    },
+    "clear": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            60
+          ]
+        }
+      ]
+    },
+    "return": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            61
+          ]
+        },
+        {
+          "docId": "doc2",
+          "termFreq": 2,
+          "position": [
+            79,
+            88
+          ]
+        }
+      ]
+    },
+    "cleanup": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 5,
+          "position": [
+            62,
+            67,
+            84,
+            93,
+            100
+          ]
+        }
+      ]
+    },
+    "call": {
+      "documentFrequency": 4,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 2,
+          "position": [
+            66,
+            82
+          ]
+        },
+        {
+          "docId": "doc2",
+          "termFreq": 2,
+          "position": [
+            27,
+            32
+          ]
+        },
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            36
+          ]
+        },
+        {
+          "docId": "doc5",
+          "termFreq": 2,
+          "position": [
+            92,
+            109
+          ]
+        }
+      ]
+    },
+    "remov": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            70
+          ]
+        }
+      ]
+    },
+    "due": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            74
+          ]
+        }
+      ]
+    },
+    "re-rend": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            75
+          ]
+        }
+      ]
+    },
+    "caus": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            76
+          ]
+        },
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            93
+          ]
+        }
+      ]
+    },
+    "develop": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            79
+          ]
+        },
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            98
+          ]
+        }
+      ]
+    },
+    "intention": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            81
+          ]
+        }
+      ]
+    },
+    "setup": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 3,
+          "position": [
+            83,
+            88,
+            96
+          ]
+        }
+      ]
+    },
+    "extra": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            85
+          ]
+        }
+      ]
+    },
+    "time": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 3,
+          "position": [
+            86,
+            104,
+            112
+          ]
+        },
+        {
+          "docId": "doc5",
+          "termFreq": 3,
+          "position": [
+            41,
+            49,
+            71
+          ]
+        }
+      ]
+    },
+    "actual": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            87
+          ]
+        },
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            88
+          ]
+        }
+      ]
+    },
+    "order": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            89
+          ]
+        }
+      ]
+    },
+    "help": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            90
+          ]
+        }
+      ]
+    },
+    "find": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            91
+          ]
+        },
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            5
+          ]
+        }
+      ]
+    },
+    "bug": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            92
+          ]
+        }
+      ]
+    },
+    "properli": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            94
+          ]
+        }
+      ]
+    },
+    "undo": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            95
+          ]
+        }
+      ]
+    },
+    "forget": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            97
+          ]
+        },
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            94
+          ]
+        }
+      ]
+    },
+    "write": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            98
+          ]
+        }
+      ]
+    },
+    "proper": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            99
+          ]
+        }
+      ]
+    },
+    "expect": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            105
+          ]
+        }
+      ]
+    },
+    "leak": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            107
+          ]
+        }
+      ]
+    },
+    "see": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            108
+          ]
+        }
+      ]
+    },
+    "duplic": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            109
+          ]
+        }
+      ]
+    },
+    "build": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc1",
+          "termFreq": 1,
+          "position": [
+            111
+          ]
+        }
+      ]
+    },
+    "object": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            1
+          ]
+        }
+      ]
+    },
+    "node.j": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            2
+          ]
+        },
+        {
+          "docId": "doc4",
+          "termFreq": 3,
+          "position": [
+            3,
+            20,
+            95
+          ]
+        }
+      ]
+    },
+    "javascript": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            3
+          ]
+        },
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            11
+          ]
+        }
+      ]
+    },
+    "list-lik": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            4
+          ]
+        }
+      ]
+    },
+    "structur": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            5
+          ]
+        }
+      ]
+    },
+    "us": {
+      "documentFrequency": 4,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 2,
+          "position": [
+            6,
+            67
+          ]
+        },
+        {
+          "docId": "doc3",
+          "termFreq": 3,
+          "position": [
+            28,
+            38,
+            69
+          ]
+        },
+        {
+          "docId": "doc4",
+          "termFreq": 3,
+          "position": [
+            99,
+            113,
+            117
+          ]
+        },
+        {
+          "docId": "doc5",
+          "termFreq": 3,
+          "position": [
+            4,
+            72,
+            83
+          ]
+        }
+      ]
+    },
+    "store": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            7
+          ]
+        }
+      ]
+    },
+    "multipl": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            8
+          ]
+        }
+      ]
+    },
+    "valu": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 3,
+          "position": [
+            9,
+            65,
+            69
+          ]
+        },
+        {
+          "docId": "doc5",
+          "termFreq": 3,
+          "position": [
+            8,
+            18,
+            35
+          ]
+        }
+      ]
+    },
+    "singl": {
+      "documentFrequency": 3,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 3,
+          "position": [
+            10,
+            63,
+            106
+          ]
+        },
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            60
+          ]
+        },
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            12
+          ]
+        }
+      ]
+    },
+    "variabl": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            11
+          ]
+        }
+      ]
+    },
+    "provid": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 4,
+          "position": [
+            13,
+            28,
+            53,
+            84
+          ]
+        },
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            26
+          ]
+        }
+      ]
+    },
+    "built-in": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            14
+          ]
+        }
+      ]
+    },
+    "method": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 5,
+          "position": [
+            15,
+            21,
+            39,
+            56,
+            91
+          ]
+        }
+      ]
+    },
+    "iter": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            16
+          ]
+        },
+        {
+          "docId": "doc5",
+          "termFreq": 2,
+          "position": [
+            82,
+            97
+          ]
+        }
+      ]
+    },
+    "transform": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 2,
+          "position": [
+            17,
+            95
+          ]
+        }
+      ]
+    },
+    "search": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            18
+          ]
+        },
+        {
+          "docId": "doc5",
+          "termFreq": 9,
+          "position": [
+            1,
+            2,
+            15,
+            24,
+            40,
+            48,
+            58,
+            79,
+            111
+          ]
+        }
+      ]
+    },
+    "content": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            19
+          ]
+        }
+      ]
+    },
+    "map": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 4,
+          "position": [
+            20,
+            76,
+            93,
+            112
+          ]
+        },
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            77
+          ]
+        }
+      ]
+    },
+    "creat": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 2,
+          "position": [
+            22,
+            40
+          ]
+        },
+        {
+          "docId": "doc3",
+          "termFreq": 2,
+          "position": [
+            12,
+            55
+          ]
+        }
+      ]
+    },
+    "new": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 2,
+          "position": [
+            23,
+            80
+          ]
+        },
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            61
+          ]
+        }
+      ]
+    },
+    "popul": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            25
+          ]
+        }
+      ]
+    },
+    "result": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 3,
+          "position": [
+            26,
+            62,
+            108
+          ]
+        }
+      ]
+    },
+    "everi": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            30
+          ]
+        },
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            16
+          ]
+        }
+      ]
+    },
+    "element": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 6,
+          "position": [
+            31,
+            47,
+            60,
+            87,
+            101,
+            105
+          ]
+        }
+      ]
+    },
+    "without": {
+      "documentFrequency": 3,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            34
+          ]
+        },
+        {
+          "docId": "doc3",
+          "termFreq": 2,
+          "position": [
+            48,
+            100
+          ]
+        },
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            119
+          ]
+        }
+      ]
+    },
+    "mutat": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            35
+          ]
+        }
+      ]
+    },
+    "origin": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            36
+          ]
+        }
+      ]
+    },
+    "filter": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 5,
+          "position": [
+            38,
+            46,
+            77,
+            98,
+            113
+          ]
+        }
+      ]
+    },
+    "shallow": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            41
+          ]
+        }
+      ]
+    },
+    "copi": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            42
+          ]
+        }
+      ]
+    },
+    "portion": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            43
+          ]
+        }
+      ]
+    },
+    "given": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 2,
+          "position": [
+            44,
+            48
+          ]
+        }
+      ]
+    },
+    "pass": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            50
+          ]
+        }
+      ]
+    },
+    "test": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            51
+          ]
+        }
+      ]
+    },
+    "implement": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            52
+          ]
+        },
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            80
+          ]
+        }
+      ]
+    },
+    "reduc": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 4,
+          "position": [
+            55,
+            58,
+            102,
+            110
+          ]
+        }
+      ]
+    },
+    "execut": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 2,
+          "position": [
+            57,
+            83
+          ]
+        },
+        {
+          "docId": "doc4",
+          "termFreq": 3,
+          "position": [
+            50,
+            53,
+            65
+          ]
+        }
+      ]
+    },
+    "output": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            64
+          ]
+        },
+        {
+          "docId": "doc4",
+          "termFreq": 2,
+          "position": [
+            7,
+            63
+          ]
+        }
+      ]
+    },
+    "commonli": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            66
+          ]
+        }
+      ]
+    },
+    "sum": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            68
+          ]
+        }
+      ]
+    },
+    "flatten": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            70
+          ]
+        }
+      ]
+    },
+    "group": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            72
+          ]
+        }
+      ]
+    },
+    "item": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            73
+          ]
+        },
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            21
+          ]
+        }
+      ]
+    },
+    "kei": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            74
+          ]
+        }
+      ]
+    },
+    "unlik": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            75
+          ]
+        }
+      ]
+    },
+    "foreach": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            78
+          ]
+        }
+      ]
+    },
+    "simpli": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            82
+          ]
+        },
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            68
+          ]
+        }
+      ]
+    },
+    "undefin": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            89
+          ]
+        }
+      ]
+    },
+    "choos": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            90
+          ]
+        }
+      ]
+    },
+    "prefer": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            92
+          ]
+        },
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            100
+          ]
+        }
+      ]
+    },
+    "length": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            97
+          ]
+        }
+      ]
+    },
+    "subset": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            100
+          ]
+        }
+      ]
+    },
+    "combin": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            104
+          ]
+        }
+      ]
+    },
+    "accumul": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            107
+          ]
+        }
+      ]
+    },
+    "overus": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            109
+          ]
+        }
+      ]
+    },
+    "task": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            111
+          ]
+        }
+      ]
+    },
+    "alreadi": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            114
+          ]
+        },
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            62
+          ]
+        }
+      ]
+    },
+    "solv": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            115
+          ]
+        }
+      ]
+    },
+    "clearli": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            116
+          ]
+        }
+      ]
+    },
+    "harder": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            118
+          ]
+        }
+      ]
+    },
+    "read": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc2",
+          "termFreq": 1,
+          "position": [
+            119
+          ]
+        }
+      ]
+    },
+    "c#": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            1
+          ]
+        }
+      ]
+    },
+    "talk": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 2,
+          "position": [
+            4,
+            96
+          ]
+        }
+      ]
+    },
+    "world": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            6
+          ]
+        }
+      ]
+    },
+    "docker": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 5,
+          "position": [
+            7,
+            11,
+            52,
+            98,
+            109
+          ]
+        }
+      ]
+    },
+    "network": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 5,
+          "position": [
+            8,
+            14,
+            33,
+            57,
+            99
+          ]
+        }
+      ]
+    },
+    "come": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            9
+          ]
+        }
+      ]
+    },
+    "default": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            10
+          ]
+        }
+      ]
+    },
+    "bridg": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 3,
+          "position": [
+            13,
+            19,
+            32
+          ]
+        }
+      ]
+    },
+    "host": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 3,
+          "position": [
+            15,
+            82,
+            110
+          ]
+        }
+      ]
+    },
+    "attach": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            18
+          ]
+        }
+      ]
+    },
+    "get": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            20
+          ]
+        }
+      ]
+    },
+    "intern": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 3,
+          "position": [
+            21,
+            79,
+            97
+          ]
+        }
+      ]
+    },
+    "ip": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 2,
+          "position": [
+            22,
+            50
+          ]
+        }
+      ]
+    },
+    "address": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 3,
+          "position": [
+            23,
+            29,
+            51
+          ]
+        }
+      ]
+    },
+    "allow": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            24
+          ]
+        },
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            2
+          ]
+        }
+      ]
+    },
+    "commun": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            26
+          ]
+        }
+      ]
+    },
+    "anoth": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            27
+          ]
+        }
+      ]
+    },
+    "custom": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            31
+          ]
+        }
+      ]
+    },
+    "resolv": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            34
+          ]
+        }
+      ]
+    },
+    "name": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 2,
+          "position": [
+            36,
+            64
+          ]
+        }
+      ]
+    },
+    "extrem": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            37
+          ]
+        }
+      ]
+    },
+    "multi-servic": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            39
+          ]
+        }
+      ]
+    },
+    "applic": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            40
+          ]
+        }
+      ]
+    },
+    "backend": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            41
+          ]
+        }
+      ]
+    },
+    "api": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            42
+          ]
+        }
+      ]
+    },
+    "reach": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 2,
+          "position": [
+            45,
+            66
+          ]
+        }
+      ]
+    },
+    "databas": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            46
+          ]
+        }
+      ]
+    },
+    "hardcod": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            49
+          ]
+        }
+      ]
+    },
+    "compos": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 2,
+          "position": [
+            53,
+            61
+          ]
+        }
+      ]
+    },
+    "automat": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            54
+          ]
+        }
+      ]
+    },
+    "dedic": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            56
+          ]
+        }
+      ]
+    },
+    "servic": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 3,
+          "position": [
+            58,
+            63,
+            67
+          ]
+        }
+      ]
+    },
+    "defin": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            59
+          ]
+        }
+      ]
+    },
+    "file": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            62
+          ]
+        }
+      ]
+    },
+    "redi": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 2,
+          "position": [
+            65,
+            71
+          ]
+        }
+      ]
+    },
+    "hostnam": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            70
+          ]
+        }
+      ]
+    },
+    "port": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 6,
+          "position": [
+            72,
+            75,
+            80,
+            81,
+            102,
+            104
+          ]
+        }
+      ]
+    },
+    "publish": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 3,
+          "position": [
+            73,
+            101,
+            105
+          ]
+        }
+      ]
+    },
+    "done": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            74
+          ]
+        }
+      ]
+    },
+    "container'": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            78
+          ]
+        }
+      ]
+    },
+    "machin": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            83
+          ]
+        }
+      ]
+    },
+    "make": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            84
+          ]
+        },
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            44
+          ]
+        }
+      ]
+    },
+    "container": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            85
+          ]
+        }
+      ]
+    },
+    "web": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            86
+          ]
+        }
+      ]
+    },
+    "reachabl": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            89
+          ]
+        }
+      ]
+    },
+    "browser": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            90
+          ]
+        }
+      ]
+    },
+    "it'": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            91
+          ]
+        }
+      ]
+    },
+    "common": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            92
+          ]
+        },
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            92
+          ]
+        }
+      ]
+    },
+    "mistak": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            93
+          ]
+        }
+      ]
+    },
+    "sinc": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            103
+          ]
+        }
+      ]
+    },
+    "requir": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            106
+          ]
+        },
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            59
+          ]
+        }
+      ]
+    },
+    "access": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc3",
+          "termFreq": 1,
+          "position": [
+            107
+          ]
+        }
+      ]
+    },
+    "event": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 9,
+          "position": [
+            0,
+            23,
+            31,
+            34,
+            64,
+            73,
+            82,
+            108,
+            115
+          ]
+        }
+      ]
+    },
+    "loop": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 8,
+          "position": [
+            1,
+            24,
+            32,
+            35,
+            74,
+            83,
+            109,
+            116
+          ]
+        },
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            84
+          ]
+        }
+      ]
+    },
+    "perform": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            4
+          ]
+        }
+      ]
+    },
+    "non-block": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            5
+          ]
+        }
+      ]
+    },
+    "input": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 3,
+          "position": [
+            6,
+            27,
+            62
+          ]
+        },
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            60
+          ]
+        }
+      ]
+    },
+    "oper": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 3,
+          "position": [
+            8,
+            15,
+            106
+          ]
+        }
+      ]
+    },
+    "despit": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            9
+          ]
+        }
+      ]
+    },
+    "fact": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            10
+          ]
+        }
+      ]
+    },
+    "thread": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            13
+          ]
+        }
+      ]
+    },
+    "offload": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            14
+          ]
+        }
+      ]
+    },
+    "kernel": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            17
+          ]
+        }
+      ]
+    },
+    "possibl": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            19
+          ]
+        }
+      ]
+    },
+    "start": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            21
+          ]
+        }
+      ]
+    },
+    "initi": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            22
+          ]
+        }
+      ]
+    },
+    "process": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 3,
+          "position": [
+            25,
+            30,
+            89
+          ]
+        },
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            32
+          ]
+        }
+      ]
+    },
+    "script": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            28
+          ]
+        }
+      ]
+    },
+    "begin": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            29
+          ]
+        }
+      ]
+    },
+    "cycl": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            33
+          ]
+        }
+      ]
+    },
+    "phase": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 5,
+          "position": [
+            37,
+            38,
+            52,
+            59,
+            112
+          ]
+        }
+      ]
+    },
+    "includ": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            39
+          ]
+        }
+      ]
+    },
+    "pend": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            41
+          ]
+        }
+      ]
+    },
+    "callback": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 7,
+          "position": [
+            42,
+            46,
+            48,
+            54,
+            67,
+            85,
+            102
+          ]
+        }
+      ]
+    },
+    "poll": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 2,
+          "position": [
+            43,
+            58
+          ]
+        }
+      ]
+    },
+    "check": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            44
+          ]
+        }
+      ]
+    },
+    "close": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            45
+          ]
+        }
+      ]
+    },
+    "queue": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            47
+          ]
+        }
+      ]
+    },
+    "schedul": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 3,
+          "position": [
+            55,
+            71,
+            101
+          ]
+        }
+      ]
+    },
+    "settimeout": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            56
+          ]
+        }
+      ]
+    },
+    "setinterv": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            57
+          ]
+        }
+      ]
+    },
+    "retriev": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            60
+          ]
+        }
+      ]
+    },
+    "relat": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            66
+          ]
+        }
+      ]
+    },
+    "block": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 2,
+          "position": [
+            68,
+            80
+          ]
+        }
+      ]
+    },
+    "noth": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            69
+          ]
+        }
+      ]
+    },
+    "els": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            70
+          ]
+        }
+      ]
+    },
+    "understand": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            72
+          ]
+        }
+      ]
+    },
+    "matter": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            75
+          ]
+        },
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            110
+          ]
+        }
+      ]
+    },
+    "long": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            76
+          ]
+        }
+      ]
+    },
+    "entir": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            81
+          ]
+        }
+      ]
+    },
+    "mean": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            84
+          ]
+        }
+      ]
+    },
+    "incom": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            87
+          ]
+        }
+      ]
+    },
+    "request": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            88
+          ]
+        }
+      ]
+    },
+    "finish": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            91
+          ]
+        }
+      ]
+    },
+    "unrespons": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            94
+          ]
+        }
+      ]
+    },
+    "load": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            97
+          ]
+        }
+      ]
+    },
+    "process.nexttick": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            100
+          ]
+        }
+      ]
+    },
+    "immedi": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            104
+          ]
+        }
+      ]
+    },
+    "current": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            105
+          ]
+        }
+      ]
+    },
+    "complet": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            107
+          ]
+        }
+      ]
+    },
+    "continu": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            110
+          ]
+        },
+        {
+          "docId": "doc5",
+          "termFreq": 2,
+          "position": [
+            25,
+            29
+          ]
+        }
+      ]
+    },
+    "next": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            111
+          ]
+        }
+      ]
+    },
+    "starv": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            114
+          ]
+        }
+      ]
+    },
+    "recurs": {
+      "documentFrequency": 2,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            118
+          ]
+        },
+        {
+          "docId": "doc5",
+          "termFreq": 2,
+          "position": [
+            90,
+            107
+          ]
+        }
+      ]
+    },
+    "care": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc4",
+          "termFreq": 1,
+          "position": [
+            120
+          ]
+        }
+      ]
+    },
+    "binari": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 4,
+          "position": [
+            0,
+            39,
+            57,
+            78
+          ]
+        }
+      ]
+    },
+    "algorithm": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 2,
+          "position": [
+            3,
+            77
+          ]
+        }
+      ]
+    },
+    "posit": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            6
+          ]
+        }
+      ]
+    },
+    "target": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 3,
+          "position": [
+            7,
+            19,
+            34
+          ]
+        }
+      ]
+    },
+    "within": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            9
+          ]
+        }
+      ]
+    },
+    "sort": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 5,
+          "position": [
+            10,
+            54,
+            63,
+            67,
+            76
+          ]
+        }
+      ]
+    },
+    "work": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            12
+          ]
+        }
+      ]
+    },
+    "repeatedli": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 2,
+          "position": [
+            13,
+            91
+          ]
+        }
+      ]
+    },
+    "divid": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            14
+          ]
+        }
+      ]
+    },
+    "interv": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 3,
+          "position": [
+            16,
+            23,
+            37
+          ]
+        }
+      ]
+    },
+    "half": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 3,
+          "position": [
+            17,
+            27,
+            31
+          ]
+        }
+      ]
+    },
+    "less": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            20
+          ]
+        }
+      ]
+    },
+    "middl": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            22
+          ]
+        }
+      ]
+    },
+    "lower": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            26
+          ]
+        }
+      ]
+    },
+    "otherwis": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            28
+          ]
+        }
+      ]
+    },
+    "upper": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            30
+          ]
+        }
+      ]
+    },
+    "repeat": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            33
+          ]
+        }
+      ]
+    },
+    "found": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            36
+          ]
+        }
+      ]
+    },
+    "empti": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            38
+          ]
+        }
+      ]
+    },
+    "complex": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 2,
+          "position": [
+            42,
+            50
+          ]
+        }
+      ]
+    },
+    "o(log n)": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            43
+          ]
+        }
+      ]
+    },
+    "significantli": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            45
+          ]
+        }
+      ]
+    },
+    "faster": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            46
+          ]
+        }
+      ]
+    },
+    "linear": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            47
+          ]
+        }
+      ]
+    },
+    "o(n)": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            51
+          ]
+        }
+      ]
+    },
+    "especi": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            52
+          ]
+        }
+      ]
+    },
+    "larg": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 2,
+          "position": [
+            53,
+            112
+          ]
+        }
+      ]
+    },
+    "dataset": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            55
+          ]
+        }
+      ]
+    },
+    "howev": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            56
+          ]
+        }
+      ]
+    },
+    "unsort": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            65
+          ]
+        }
+      ]
+    },
+    "first": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            66
+          ]
+        }
+      ]
+    },
+    "take": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            68
+          ]
+        }
+      ]
+    },
+    "least": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            69
+          ]
+        }
+      ]
+    },
+    "o(n log n)": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            70
+          ]
+        }
+      ]
+    },
+    "effici": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            73
+          ]
+        }
+      ]
+    },
+    "comparison": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            74
+          ]
+        }
+      ]
+    },
+    "either": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            81
+          ]
+        }
+      ]
+    },
+    "pointer": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            85
+          ]
+        }
+      ]
+    },
+    "repres": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            86
+          ]
+        }
+      ]
+    },
+    "low": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            87
+          ]
+        }
+      ]
+    },
+    "high": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            88
+          ]
+        }
+      ]
+    },
+    "bound": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            89
+          ]
+        }
+      ]
+    },
+    "smaller": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            94
+          ]
+        }
+      ]
+    },
+    "sub": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            95
+          ]
+        }
+      ]
+    },
+    "approach": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            98
+          ]
+        }
+      ]
+    },
+    "gener": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            99
+          ]
+        }
+      ]
+    },
+    "product": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            101
+          ]
+        }
+      ]
+    },
+    "avoid": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            103
+          ]
+        }
+      ]
+    },
+    "overhead": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            104
+          ]
+        }
+      ]
+    },
+    "stack": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            105
+          ]
+        }
+      ]
+    },
+    "space": {
+      "documentFrequency": 1,
+      "postings": [
+        {
+          "docId": "doc5",
+          "termFreq": 1,
+          "position": [
+            106
+          ]
+        }
+      ]
+    }
+  },
+  "docLengths": {
+    "doc1": 113,
+    "doc2": 120,
+    "doc3": 111,
+    "doc4": 121,
+    "doc5": 114
+  },
+  "avgDocLength": 115.8,
+  "totalDocuments": 5
+}

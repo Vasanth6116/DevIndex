@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Example Docs Page</title>
+  </head>
+  <body>
+    <nav>Home | Docs | Blog | GitHub</nav>
+    <header>Site Logo</header>
+    <aside class="sidebar">Related links: useState, useContext, useMemo</aside>
+    <article>
+      <h1>Understanding useCallback</h1>
+      <p>
+        The useCallback hook returns a memoized version of a callback function
+        that only changes if one of its dependencies has changed. This is useful
+        when passing callbacks to optimized child components that rely on
+        reference equality to prevent unnecessary re-renders.
+      </p>
+      <p>
+        Without useCallback, a new function instance is created on every render,
+        which can cause child components wrapped in memo to re-render even when
+        nothing meaningful has changed.
+      </p>
+    </article>
+    <footer>Copyright 2026. All rights reserved. Privacy Policy | Terms</footer>
+    <script>
+      console.log("analytics tracking code here");
+    </script>
+  </body>
+</html>
