@@ -28,7 +28,7 @@ export default [
       requestsPerSecond: 2,
       maxRetries: 3,
       retryDelay: 1000,
-      maxPages: 20,
+      maxPages: 5,
     },
   },
 
