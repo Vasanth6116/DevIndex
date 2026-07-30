@@ -1,21 +1,88 @@
+// /*
+//     Resonsibility: given a url download the html and return
+//     input : url
+//     return: html page
+// */
+// import axios from "axios";
+// export async function fetchPage(url) {
+//   try {
+//     const response = await axios.get(url, {
+//       headers: {
+//         "User-Agent":
+//           "DevIndexBot/0.1 (learning project; contact: vasanthjayaraman6@gmail.com)",
+//       },
+//       timeout: 10000,
+//     });
+//     return {
+//       success: true,
+//       url,
+//       html: response.data,
+//       status: response.status,
+//       headers: response.headers,
+//     };
+//   } catch (error) {
+//     return {
+//       success: false,
+//       url,
+//       status: error.response?.status || null,
+//       error: error.message,
+//     };
+//   }
+// }
+// import axios from "axios";
+
+// export async function fetchPage(url) {
+//   const response = await axios.get(url, {
+//     headers: {
+//       "User-Agent":
+//         "DevIndexBot/0.1 (learning project; contact: vasanthjayaraman6@gmail.com)",
+//     },
+//     timeout: 10000,
+//   });
+
+//   return {
+//     url,
+//     rawHtml: response.data,
+//     httpStatus: response.status,
+//     headers: response.headers,
+//   };
+// }
 import axios from "axios";
 
-/**
- * fetchPage.js
- *
- * The simplest possible version: given a URL, return the raw HTML string.
- * No retries, no rate limiting, no robots.txt check yet — those come once
- * this base case is proven to work against a real page.
- */
-export default async function fetchPage(url) {
+export async function fetchPage(
+  url,
+  { etag = null, lastModified = null } = {},
+) {
+  const headers = {
+    "User-Agent":
+      "DevIndexBot/0.1 (learning project; contact: vasanthjayaraman6@gmail.com)",
+  };
+
+  // -------------------------------
+  // Conditional Request Headers
+  // -------------------------------
+
+  if (etag) {
+    headers["If-None-Match"] = etag;
+  }
+
+  if (lastModified) {
+    headers["If-Modified-Since"] = lastModified;
+  }
+
   const response = await axios.get(url, {
-    // Identify ourselves honestly, per CRAWLER.md's ethical crawling section —
-    // never pretend to be a browser.
-    headers: {
-      "User-Agent": "DevIndexBot/0.1 (learning project; contact: your-email@example.com)",
-    },
-    timeout: 10000, // 10 seconds — fail fast rather than hang forever on a slow/dead page
+    headers,
+    timeout: 10000,
+
+    // Don't throw for 304
+    validateStatus: (status) =>
+      (status >= 200 && status < 300) || status === 304,
   });
 
-  return response.data; // raw HTML as a string
+  return {
+    url,
+    rawHtml: response.status === 304 ? null : response.data,
+    httpStatus: response.status,
+    headers: response.headers,
+  };
 }

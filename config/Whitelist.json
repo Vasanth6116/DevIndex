@@ -1,0 +1,26 @@
+[
+  {
+    "domain": "react.dev",
+    "seedUrl": "https://react.dev/learn",
+    "sourceType": "official_docs",
+    "maxPages": 5
+  },
+  {
+    "domain": "developer.mozilla.org",
+    "seedUrl": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+    "sourceType": "official_docs",
+    "maxPages": 5
+  },
+  {
+    "domain": "nodejs.org",
+    "seedUrl": "https://nodejs.org/api/",
+    "sourceType": "official_docs",
+    "maxPages": 5
+  },
+  {
+    "domain": "www.freecodecamp.org",
+    "seedUrl": "https://www.freecodecamp.org/news/",
+    "sourceType": "educational",
+    "maxPages": 5
+  }
+]
