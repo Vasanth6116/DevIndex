@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>DevIndex - Search Homepage</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "secondary": "#7c52aa",
+                "secondary-container": "#eedcff",
+                "surface-container-low": "#fbf2fb",
+                "background": "#fef7ff",
+                "surface-variant": "#f2e8f2",
+                "tertiary": "#0096cc",
+                "on-secondary": "#ffffff",
+                "on-tertiary-fixed-variant": "#005580",
+                "inverse-surface": "#2e1a28",
+                "secondary-fixed-dim": "#c8a8e8",
+                "on-primary": "#ffffff",
+                "tertiary-fixed-dim": "#80d0f0",
+                "primary-container": "#f080c0",
+                "outline": "#907898",
+                "surface": "#fef7ff",
+                "on-surface-variant": "#604868",
+                "on-secondary-fixed": "#1a1030",
+                "inverse-primary": "#f0a0cc",
+                "surface-bright": "#fef7ff",
+                "on-error-container": "#9b1c1c",
+                "tertiary-container": "#40c0ee",
+                "surface-container-lowest": "#ffffff",
+                "on-tertiary-fixed": "#001a33",
+                "surface-dim": "#e0d6e0",
+                "secondary-fixed": "#eedcff",
+                "outline-variant": "#dcc8e0",
+                "on-secondary-container": "#2e2040",
+                "error-container": "#ffe8e8",
+                "surface-container": "#f8eef8",
+                "tertiary-fixed": "#c8eaff",
+                "on-error": "#ffffff",
+                "on-tertiary": "#ffffff",
+                "primary-fixed": "#ffd6ee",
+                "surface-tint": "#e040a0",
+                "on-primary-fixed-variant": "#a02070",
+                "primary-fixed-dim": "#f0a0cc",
+                "on-primary-container": "#2e1a28",
+                "surface-container-high": "#f2e8f2",
+                "on-background": "#2e1a28",
+                "on-secondary-fixed-variant": "#4a3068",
+                "surface-container-highest": "#ece2ec",
+                "primary": "#e040a0",
+                "on-surface": "#2e1a28",
+                "inverse-on-surface": "#fef7ff",
+                "error": "#e53e3e",
+                "on-primary-fixed": "#3d0028",
+                "on-tertiary-container": "#00334d"
+        },
+        "borderRadius": {
+                "DEFAULT": "1rem",
+                "lg": "2rem",
+                "xl": "3rem",
+                "full": "9999px"
+        },
+        "spacing": {},
+        "fontFamily": {
+                "headline": [
+                        "Geist", "sans-serif"
+                ],
+                "display": [
+                        "Geist", "sans-serif"
+                ],
+                "body": [
+                        "Geist", "sans-serif"
+                ],
+                "label": [
+                        "Geist", "sans-serif"
+                ]
+        },
+        "fontSize": {}
+},
+    },
+  }
+</script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings:
+          'FILL' 0,
+          'wght' 400,
+          'GRAD' 0,
+          'opsz' 24
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-[#0a1128] via-[#12306d] to-[#0052d4] text-white font-body h-screen w-screen overflow-hidden flex flex-col justify-between items-center selection:bg-cyan-500 selection:text-white">
+<!-- TopNavBar Structural Command: Suppressed as per instructions for a focused linear intent -->
+<main class="flex-grow flex flex-col justify-center items-center w-full px-6 max-w-7xl mx-auto h-full">
+<!-- Logo -->
+<div class="mb-12 text-center">
+<h1 class="font-headline text-6xl md:text-8xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-500 tracking-tighter drop-shadow-lg">DevIndex</h1>
+</div>
+<!-- Search Form -->
+<form class="w-full max-w-[800px] relative group" onsubmit="event.preventDefault(); alert('Search triggered!');">
+<div class="relative flex items-center w-full h-20 md:h-24 rounded-full bg-white/10 backdrop-blur-md border border-white/20 shadow-[0_0_30px_rgba(0,180,255,0.2)] group-hover:shadow-[0_0_40px_rgba(0,180,255,0.3)] transition-all duration-300 overflow-hidden focus-within:border-cyan-400 focus-within:ring-4 focus-within:ring-cyan-500/30 focus-within:bg-white/15">
+<!-- Search Icon -->
+<div class="flex items-center justify-center pl-8 pr-4 text-cyan-400">
+<span class="material-symbols-outlined text-4xl" data-icon="search">search</span>
+</div>
+<!-- Input -->
+<input class="flex-grow h-full bg-transparent border-none text-xl md:text-2xl font-body text-white placeholder:text-blue-200/60 focus:ring-0 focus:outline-none" placeholder="Search developer docs, guides, and more..." type="text"/>
+<!-- Keyboard Hint -->
+<div class="flex items-center justify-center pr-8 pl-4">
+<span class="font-label text-base font-bold text-white/90 px-5 py-3 rounded-full bg-white/10 border border-white/20 shadow-inner backdrop-blur-sm">
+                        CMD+K
+                    </span>
+</div>
+</div>
+<!-- Quick Links / Chips -->
+<div class="flex justify-center flex-wrap gap-4 mt-10">
+<span class="font-body text-base font-medium text-blue-200 mr-2 flex items-center">Trending:</span>
+<button class="px-5 py-2.5 rounded-full bg-white/5 backdrop-blur-sm text-cyan-300 font-label text-base font-bold hover:bg-cyan-500/20 hover:text-cyan-100 hover:scale-105 transform transition-all border border-cyan-500/30 shadow-sm hover:shadow-[0_0_15px_rgba(34,211,238,0.4)]" type="button">React 19</button>
+<button class="px-5 py-2.5 rounded-full bg-white/5 backdrop-blur-sm text-blue-300 font-label text-base font-bold hover:bg-blue-500/20 hover:text-blue-100 hover:scale-105 transform transition-all border border-blue-500/30 shadow-sm hover:shadow-[0_0_15px_rgba(59,130,246,0.4)]" type="button">Tailwind v4</button>
+<button class="px-5 py-2.5 rounded-full bg-white/5 backdrop-blur-sm text-teal-300 font-label text-base font-bold hover:bg-teal-500/20 hover:text-teal-100 hover:scale-105 transform transition-all border border-teal-500/30 shadow-sm hover:shadow-[0_0_15px_rgba(20,184,166,0.4)]" type="button">Next.js App Router</button>
+</div>
+</form>
+</main>
+<!-- Footer -->
+<footer class="absolute bottom-0 w-full flex flex-col md:flex-row justify-between items-center px-6 py-6 border-t border-white/10 bg-black/20 backdrop-blur-md opacity-70 hover:opacity-100 transition-opacity">
+<div class="mb-4 md:mb-0">
+<span class="font-headline font-bold text-white">DevIndex</span>
+<span class="font-body text-sm text-blue-200/70 ml-2">© 2024 DevIndex Inc.</span>
+</div>
+<nav class="flex gap-6">
+<a class="font-body text-sm font-medium text-blue-200/80 hover:text-cyan-400 transition-colors" href="#">Privacy</a>
+<a class="font-body text-sm font-medium text-blue-200/80 hover:text-cyan-400 transition-colors" href="#">Terms</a>
+<a class="font-body text-sm font-medium text-blue-200/80 hover:text-cyan-400 transition-colors" href="#">GitHub</a>
+<a class="font-body text-sm font-medium text-blue-200/80 hover:text-cyan-400 transition-colors" href="#">Status</a>
+</nav>
+</footer>
+</body></html>
