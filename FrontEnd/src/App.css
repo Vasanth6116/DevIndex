@@ -1,0 +1,95 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: white;
+  color: #202124;
+}
+
+.app {
+  min-height: 100vh;
+  padding-top: 30vh;
+  text-align: center;
+}
+
+.app h1 {
+  font-size: 42px;
+  margin-bottom: 25px;
+}
+
+.search-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.search-form input {
+  width: 500px;
+  padding: 14px 18px;
+  border: 1px solid #ccc;
+  border-radius: 24px;
+  font-size: 16px;
+  outline: none;
+}
+
+.search-form input:focus {
+  border-color: #888;
+}
+
+.search-form button {
+  padding: 12px 20px;
+  border: 1px solid #ccc;
+  background: #f8f8f8;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.results-page {
+  padding-top: 30px;
+  text-align: left;
+}
+
+.results-page h1 {
+  margin-left: 10%;
+  font-size: 28px;
+}
+
+.results-page .search-form {
+  justify-content: flex-start;
+  margin-left: 10%;
+}
+
+.results {
+  width: 700px;
+  margin-left: 10%;
+  margin-top: 40px;
+}
+
+.result {
+  margin-bottom: 35px;
+}
+
+.result a {
+  font-size: 20px;
+  color: #1a0dab;
+  text-decoration: none;
+}
+
+.result a:hover {
+  text-decoration: underline;
+}
+
+.url {
+  color: #188038;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.result p {
+  color: #4d5156;
+  line-height: 1.5;
+  margin-top: 6px;
+}
