@@ -1,5 +1,6 @@
 import pipeline from "../TextProcessing/pipeline.js";
 import { scoreDocumentsTFIDF } from "../Ranking/tfidf.js";
+import scoreDocumentsCombined from "../Ranking/combinedScorer.js";
 
 /**
  * search.js
@@ -9,12 +10,20 @@ import { scoreDocumentsTFIDF } from "../Ranking/tfidf.js";
  * scores candidate documents, and attaches human-readable metadata
  * (title/url) for display.
  *
- * The `scorer` parameter defaults to TF-IDF but accepts ANY function with
- * the same signature — this is what lets you swap in BM25 later with zero
- * changes to this file, just by passing a different function in.
+ * The `scorer` parameter defaults to the combined scorer (BM25 + authority + freshness)
+ * but accepts ANY function with the same signature. This allows easy experimentation
+ * with different ranking strategies.
+ *
+ * Phase 1: scoreDocumentsTFIDF (baseline)
+ * Phase 2: scoreDocumentsCombined (BM25 + signals)
  */
-export default function search(query, indexBundle, scorer = scoreDocumentsTFIDF) {
-  const { index, docLengths, avgDocLength, totalDocuments, documents } = indexBundle;
+export default function search(
+  query,
+  indexBundle,
+  scorer = scoreDocumentsCombined,
+) {
+  const { index, docLengths, avgDocLength, totalDocuments, documents } =
+    indexBundle;
 
   const queryTokens = pipeline(query);
   const queryTerms = queryTokens.map((t) => t.value);
@@ -25,9 +34,10 @@ export default function search(query, indexBundle, scorer = scoreDocumentsTFIDF)
     docLengths,
     avgDocLength,
     totalDocuments,
+    documents, // Combined scorer needs full document metadata for authority/freshness
   });
 
-  return ranked.map(({ docId, score }) => {
+  return ranked.map(({ docId, score, signals }) => {
     const doc = documents.find((d) => d.id === docId);
     return {
       docId,
@@ -35,6 +45,12 @@ export default function search(query, indexBundle, scorer = scoreDocumentsTFIDF)
       title: doc?.title,
       url: doc?.url,
       sourceType: doc?.sourceType,
+      signals, // Include signal breakdown for transparency
     };
   });
 }
+
+/**
+ * Export alternative scorers for comparison
+ */
+export { scoreDocumentsTFIDF, scoreDocumentsCombined };
